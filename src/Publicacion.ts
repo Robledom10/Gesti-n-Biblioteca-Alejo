@@ -2,9 +2,9 @@ class Publicacion {
   private __titulo: string;
   private __autor: string;
   private __anio: number;
-  private __disponible: boolean = true;
+  private __disponible: boolean;
 
-  constructor(titulo: string, autor: string, anio: number, disponible: boolean) {
+  constructor(titulo: string, autor: string, anio: number, disponible: boolean = true) {
     this.__titulo = titulo;
     this.__autor = autor;
     this.__anio = anio;
